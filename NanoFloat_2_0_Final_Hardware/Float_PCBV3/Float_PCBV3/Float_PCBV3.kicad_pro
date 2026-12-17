@@ -416,13 +416,21 @@
         "uuid": "6232a4e7-0ef3-4d77-966c-57496997a7ac"
       }
     ],
-    "used_designators": "#PWR1-4,C1-3,R1,IC1,U1",
+    "used_designators": "L1-2,FB1,#PWR1-8,C1-9,R1-2,IC1-2,U1-2",
     "variants": []
   },
   "sheets": [
     [
       "6232a4e7-0ef3-4d77-966c-57496997a7ac",
       "Float_PCBV3"
+    ],
+    [
+      "9844ab0f-5135-4704-a440-d11dd4985e98",
+      "MCU"
+    ],
+    [
+      "d1c424b5-db13-455f-a3ab-afe7b1e4c978",
+      "6V_TO_3V3_BUCK"
     ]
   ],
   "text_variables": {},

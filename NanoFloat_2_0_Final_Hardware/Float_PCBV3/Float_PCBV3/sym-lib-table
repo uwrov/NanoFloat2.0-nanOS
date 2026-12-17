@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Float_v3_lib") (type "KiCad") (uri "/Users/duorah/NanoFloat2.0-nanOS/NanoFloat_2_0_Final_Hardware/Float_PCBV3/Float_v3_lib.kicad_sym") (options "") (descr ""))
+)
